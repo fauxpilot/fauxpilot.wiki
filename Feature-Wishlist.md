@@ -1,4 +1,4 @@
-This page documents all the things that we hope to do to make FauxPilot better. Basically, if I had infinite free time, this is what I would do, and maybe will help give other contributors an idea of things they could work in. If you've got something you want to add to this list, please open an issue to discuss it!
+This page documents all the things that we hope to do to make FauxPilot better. Basically, if I had infinite free time, this is what I would do, and maybe will help give other contributors an idea of things they could work on. If you've got something you want to add to this list, please open an issue to discuss it!
 
 If you want to try to tackle one of these wishlist items, please open an issue to track your progress and add a link to the issue on this page.
 
