@@ -16,7 +16,7 @@ This page documents
 
 - Some developer-oriented documentation: how to build the necessary Docker images (and where the Dockerfiles for them can be found), how to submit PRs, etc.
 
-## Testing
+## Testing/Maintenance
 
 - Basic CI/CD to rebuild the Docker images and push them to Docker Hub automatically when they get updated.
 
@@ -26,6 +26,8 @@ This page documents
   - Some tests that try to exercise the larger models as well, which can be run locally periodically to make sure everything is still working.
 
 - Performance benchmarking scripts: how fast can we generate new tokens on various GPUs/models? Making it easy to check this will help test for performance regressions.
+
+- Syncing with upstream FT and Triton, and contributing back fixes and changes we've made locally.
 
 ## Features
 
@@ -39,5 +41,7 @@ This page documents
 - Some features to make it possible to deploy FauxPilot in production and scale it up to more than just a single local user. Most basic scaling feature: the ability to run multiple Triton instances on the backend with the FauxPilot proxy load-balancing between them. More advanced/complex features: batching together multiple requests that come in at the same time (and possibly even choosing batches of similar lengths which helps improve GPU perf) - this could be tricky to do while satisfying some latency constraints.
 
 - Token streaming. OpenAI's API allows tokens to be streamed to the user as they're generated. We currently fake this by just generating the whole completion and returning it all at once. Making it stream results as they come in would be nice for some kinds of interactive use. This could have negative effects on latency though, which would have to be evaluated.
+
+- Logits/log-probabilities for the top K tokens. Again this is supported by OpenAI's API, but FasterTransformer only provides the probability of the top token. This one isn't too hard to add (I think) but needs changes to the FT codebase. The official Copilot VSCode plugin uses the difference in the probabilities of the top two tokens to get a measure of how confident it is in a given suggestion; we currently just make up a fake probability for everything except the top token.
 
 - Mechanism for cancelling in-flight requests. In the context of an IDE plugin there may be many requests made that become irrelevant because the user keeps typing; it would be great to have a way to cancel a request that's in progress so we don't waste the GPU time.
