@@ -1,4 +1,6 @@
-This page documents 
+This page documents all the things that we hope to do to make FauxPilot better. Basically, if I had infinite free time, this is what I would do, and maybe will help give other contributors an idea of things they could work in. If you've got something you want to add to this list, please open an issue to discuss it!
+
+If you want to try to tackle one of these wishlist items, please open an issue to track your progress and add a link to the issue on this page.
 
 ## Documentation
 
@@ -45,3 +47,5 @@ This page documents
 - Logits/log-probabilities for the top K tokens. Again this is supported by OpenAI's API, but FasterTransformer only provides the probability of the top token. This one isn't too hard to add (I think) but needs changes to the FT codebase. The official Copilot VSCode plugin uses the difference in the probabilities of the top two tokens to get a measure of how confident it is in a given suggestion; we currently just make up a fake probability for everything except the top token.
 
 - Mechanism for cancelling in-flight requests. In the context of an IDE plugin there may be many requests made that become irrelevant because the user keeps typing; it would be great to have a way to cancel a request that's in progress so we don't waste the GPU time.
+
+- Some kind of **opt-in** logging/analytics/telemetry to support things like research studies using FauxPilot.
