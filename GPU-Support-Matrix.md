@@ -1,0 +1,5 @@
+This page documents the GPU configurations that are known to work (or not work) and what models they are known to work with. If you have used FauxPilot with a GPU and model configuration that's not listed in the table below, please add it!
+
+| GPU Model | VRAM | Number of GPUs | Working? | Notes |
+| --------- | ---- | -------------- | -------- | ----- |
+| NVIDIA RTX A6000 | 48GB | 1,2,4 | Yes |   |
