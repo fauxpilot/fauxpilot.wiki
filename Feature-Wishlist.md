@@ -1,4 +1,4 @@
-This page documents all the things that we hope to do to make FauxPilot better. Basically, if I had infinite free time, this is what I would do, and maybe will help give other contributors an idea of things they could work on. If you've got something you want to add to this list, please open an issue to discuss it!
+This page documents all the things that we hope to do to make FauxPilot better. Basically, if I had infinite free time, this is what I would do, and this maybe will help give other contributors an idea of things they could work on. If you've got something you want to add to this list, please open an issue to discuss it!
 
 If you want to try to tackle one of these wishlist items, please open an issue to track your progress and add a link to the issue on this page.
 
@@ -6,7 +6,7 @@ If you want to try to tackle one of these wishlist items, please open an issue t
 
 - A list of supported GPUs and models known to work with FauxPilot (initial page here: [[GPU Support Matrix|GPU-Support-Matrix]])
 
-- A troubleshooting FAQ/guide to help people diagnose the sometimes cryptic errors that Triton and the NVIDIA container throw (usually caused by something like CUDA/NVIDIA driver version issues)
+- A troubleshooting FAQ/guide to help people diagnose the sometimes cryptic errors that Triton and the NVIDIA container throw (usually caused by something like CUDA/NVIDIA driver version issues).
 
 - A bit more documentation on how to get the official Copilot VSCode extension to talk to FauxPilot, including discussion of how to update the tokenizer it uses to use the CodeGen tokenizer instead (which is still not fully tested but should fix issues with Copilot requesting prompts that don't actually fit into the models' context window).
 
@@ -33,9 +33,9 @@ If you want to try to tackle one of these wishlist items, please open an issue t
 
 ## Features
 
-- Support for HuggingFace+DeepSpeed models. Apparently these have [gotten very fast](https://huggingface.co/blog/bloom-inference-pytorch-scripts), and many models also support things that can cut the memory requirements in half like [INT8 quantization](https://huggingface.co/blog/hf-bitsandbytes-integration) (more [in-depth post here](https://timdettmers.com/2022/08/17/llm-int8-and-emergent-features/)). Triton supports a [Python backend that can be used to run HF models](https://github.com/triton-inference-server/server/issues/2747), but it seems to be poorly documented right now.
+- Support for HuggingFace+DeepSpeed models. Apparently, these have [gotten very fast](https://huggingface.co/blog/bloom-inference-pytorch-scripts), and many models also support things that can cut the memory requirements in half like [INT8 quantization](https://huggingface.co/blog/hf-bitsandbytes-integration) (more [in-depth post here](https://timdettmers.com/2022/08/17/llm-int8-and-emergent-features/)). Triton supports a [Python backend that can be used to run HF models](https://github.com/triton-inference-server/server/issues/2747), but it seems to be poorly documented right now.
 
-- More models! Once we have an HF backend we can add a bunch of new and exciting code models beyond the existing Salesforce CodeGen ones that will give some cool capabilities, like:
+- More models! Once we have an HF backend, we can add a bunch of new and exciting code models beyond the existing Salesforce CodeGen ones that will give some cool capabilities, like:
   - [Polycoder](https://github.com/VHellendoorn/Code-LMs) - a code model "trained on a [large corpus](https://github.com/VHellendoorn/Code-LMs#data-characteristics) of code spanning 12 programming languages. This includes a 2.7B parameter model (nick-named PolyCoder, trained for 100K and 150K steps)."
   - [Facebook Incoder](https://huggingface.co/facebook/incoder-1B) - Adds the ability to consider program context both before *and* after the cursor, and fill in the middle.
   - [CodeParrot](https://huggingface.co/codeparrot/codeparrot) - A code model trained by HuggingFace on Python code
@@ -46,6 +46,6 @@ If you want to try to tackle one of these wishlist items, please open an issue t
 
 - Logits/log-probabilities for the top K tokens. Again this is supported by OpenAI's API, but FasterTransformer only provides the probability of the top token. This one isn't too hard to add (I think) but needs changes to the FT codebase. The official Copilot VSCode plugin uses the difference in the probabilities of the top two tokens to get a measure of how confident it is in a given suggestion; we currently just make up a fake probability for everything except the top token.
 
-- Mechanism for cancelling in-flight requests. In the context of an IDE plugin there may be many requests made that become irrelevant because the user keeps typing; it would be great to have a way to cancel a request that's in progress so we don't waste the GPU time.
+- Mechanism for cancelling in-flight requests. In the context of an IDE plugin, there may be many requests made that become irrelevant because the user keeps typing; it would be great to have a way to cancel a request that's in progress so we don't waste the GPU time.
 
 - Some kind of **opt-in** logging/analytics/telemetry to support things like research studies using FauxPilot.
