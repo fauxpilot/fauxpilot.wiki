@@ -4,4 +4,6 @@ This page documents the GPU configurations that are known to work (or not work) 
 | --------- | ---- | -------------- | -------- | ------ | ----- |
 | NVIDIA RTX A6000 | 48GB | 1, 2, 4 | Yes | 350M, 2B, 6B, 16B | |
 | NVIDIA RTX 3080Ti| 12GB | 1 | Yes | 350M, 2B | |
+| NVIDIA RTX 2080Ti| 12GB | 1 | Yes | 350M, 2B, 6B | |
 | NVIDIA GTX 1080Ti | 11GB | 1 | Yes | 350M, 2B | |
+| NVIDIA Titan Xp | 12GB | 1 | Yes | 350M, 2B, 6B | |
