@@ -2,7 +2,7 @@ This page documents the GPU configurations that are known to work (or not work) 
 
 | GPU Model | VRAM | Number of GPUs | Working? | Models | Notes | Checker |
 | --------- | ---- | -------------- | -------- | ------ | ----- | ------- |
-| NVIDIA RTX A6000 | 48GB | 1, 2, 4 | Yes | 350M, 2B, 6B, 16B | | @??? |
+| NVIDIA RTX A6000 | 48GB | 1, 2, 4 | Yes | 350M, 2B, 6B, 16B | | @moyix |
 | NVIDIA RTX 3090 | 24GB | 1 | Yes | 2B | | @152334H
 | NVIDIA RTX 3080Ti| 12GB | 1 | Yes | 350M, 2B | | @??? |
 | NVIDIA RTX 2080Ti| 12GB | 1 | Yes | 350M, 2B, 6B | | @leemgs |
