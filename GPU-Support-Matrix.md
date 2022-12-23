@@ -6,8 +6,9 @@ This page documents the GPU configurations that are known to work (or not work) 
 | NVIDIA RTX 3090 | 24GB | 1 | Yes | 2B | | @152334H |
 | NVIDIA RTX 3090 | 24GB | 1 | Yes | 6B |  Docker-in-WSL2 & fauxpilot-windows | @Frederisk |
 | NVIDIA RTX 3080Ti| 12GB | 1 | Yes | 350M, 2B | | @??? |
+| NVIDIA RTX 3060Ti | 8GB | 1| Yes | 350M, 2B | Tested in Docker-in-WSL | @dewacandra4 |
 | NVIDIA RTX 2080Ti| 12GB | 1 | Yes | 350M, 2B, 6B | | @leemgs |
 | NVIDIA RTX 2060 XC | 12GB | 1 | Yes | 2B | Tested in Docker-in-WSL | @azeemba |
 | NVIDIA GTX 1080Ti | 11GB | 1 | Yes | 350M, 2B | | @??? |
+| NVIDIA GTX 1060 | 6GB | 1 | Yes | 350M | Docker-in-WSL2 & fauxpilot-windows | @Frederisk |
 | NVIDIA Titan Xp | 12GB | 1 | Yes | 350M, 2B, 6B | | @leemgs |
-| NVIDIA RTX 3060Ti | 8GB | 1| Yes | 350M, 2B | Tested in Docker-in-WSL | @dewacandra4
