@@ -5,7 +5,7 @@
 * [Visual Studio Code - Fauxpilot Client](https://github.com/Venthe/vscode-fauxpilot)
 The original source code has been mirrored from the VSC extension guidelines. Please be careful! This extension requires the Fauxpilot server by @moyix to work.
 
-* [vim] (https://github.com/fauxpilot/fauxpilot/discussions/72)
+* [Use fauxpilot in vim](https://github.com/fauxpilot/fauxpilot/discussions/72)
 based on copilot.vim
 * To be continued ...
 
