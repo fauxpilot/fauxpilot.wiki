@@ -5,6 +5,7 @@ This page documents the GPU configurations that are known to work (or not work) 
 | NVIDIA Tesla A100 | 80GB | 1 | Yes | 350M, 2B, 6B, 16B | | @leemgs |
 | NVIDIA RTX A6000 | 48GB | 1, 2, 4 | Yes | 350M, 2B, 6B, 16B | | @moyix |
 | NVIDIA RTX A4000 | 16GB | 1 | Yes | 6B | | @grantharris33 |
+| NVIDIA RTX 4090 | 24GB | 1 | Yes | 6B | | @TK009 |
 | NVIDIA RTX 3090 | 24GB | 1 | Yes | 2B | | @152334H |
 | NVIDIA RTX 3090 | 24GB | 1 | Yes | 6B |  Docker-in-WSL2 & fauxpilot-windows | @Frederisk |
 | NVIDIA RTX 3080Ti| 12GB | 1 | Yes | 350M, 2B | | @??? |
