@@ -17,4 +17,5 @@ This page documents the GPU configurations that are known to work (or not work) 
 | NVIDIA RTX 2060 XC | 12GB | 1 | Yes | 2B | Tested in Docker-in-WSL | @azeemba |
 | NVIDIA GTX 1080Ti | 11GB | 1 | Yes | 350M, 2B | | @??? |
 | NVIDIA GTX 1060 | 6GB | 1 | Yes | 350M | Docker-in-WSL2 & fauxpilot-windows | @Frederisk |
+| NVIDIA GTX 1060 | 6GB | 1 | Yes | 350M | Linux as is | @billyblackburn |
 | NVIDIA Titan Xp | 12GB | 1 | Yes | 350M, 2B, 6B | | @leemgs |
