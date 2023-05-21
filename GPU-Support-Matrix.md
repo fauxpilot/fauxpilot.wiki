@@ -3,6 +3,7 @@ This page documents the GPU configurations that are known to work (or not work) 
 | GPU Model | VRAM | Number of GPUs | Working? | Models | Notes | Checker |
 | --------- | ---- | -------------- | -------- | ------ | ----- | ------- |
 | NVIDIA Tesla A100 | 80GB | 1 | Yes | 350M, 2B, 6B, 16B | | @leemgs |
+| NVIDIA Tesla A100 | 40GB | 1 | Yes | 16B | | @Ghost-Assassin | 
 | NVIDIA Tesla T4 | 16GB | 1, 2, 4 | Yes | 350M, 2B, 6B | | @Jaeker0512 |
 | NVIDIA RTX A6000 | 48GB | 1, 2, 4 | Yes | 350M, 2B, 6B, 16B | | @moyix |
 | NVIDIA RTX A4000 | 16GB | 1 | Yes | 6B | | @grantharris33 |
@@ -19,3 +20,4 @@ This page documents the GPU configurations that are known to work (or not work) 
 | NVIDIA GTX 1060 | 6GB | 1 | Yes | 350M | Docker-in-WSL2 & fauxpilot-windows | @Frederisk |
 | NVIDIA GTX 1060 | 6GB | 1 | Yes | 350M | Linux as is | @billyblackburn |
 | NVIDIA Titan Xp | 12GB | 1 | Yes | 350M, 2B, 6B | | @leemgs |
+| AMD RX6800XT | 16GB | 1 | Yes | 2B | Python Backend Only. Used hack as https://github.com/fauxpilot/fauxpilot/discussions/81#discussioncomment-5785300 | @Ghost-Assassin | 
