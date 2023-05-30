@@ -5,6 +5,7 @@ This page documents the GPU configurations that are known to work (or not work) 
 | NVIDIA Tesla A100 | 80GB | 1 | Yes | 350M, 2B, 6B, 16B | | @leemgs |
 | NVIDIA Tesla A100 | 40GB | 1 | Yes | 16B | | @Ghost-Assassin | 
 | NVIDIA Tesla T4 | 16GB | 1, 2, 4 | Yes | 350M, 2B, 6B | | @Jaeker0512 |
+| NVIDIA Tesla V100 | 16GB | 1 | Yes | 350M, 6B | Out of memory when tried 16B-multi-2gpu on 2 such GPUs | @askoldilvento |
 | NVIDIA RTX A6000 | 48GB | 1, 2, 4 | Yes | 350M, 2B, 6B, 16B | | @moyix |
 | NVIDIA RTX A4000 | 16GB | 1 | Yes | 6B | | @grantharris33 |
 | NVIDIA RTX 4090 | 24GB | 1 | Yes | 6B | | @TK009 |
