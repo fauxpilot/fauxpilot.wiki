@@ -13,6 +13,7 @@ This page documents the GPU configurations that are known to work (or not work) 
 | NVIDIA RTX 3090 | 24GB | 1 | Yes | 6B |  Docker-in-WSL2 & fauxpilot-windows | @Frederisk |
 | NVIDIA RTX 3090 | 24GB | 1 | Yes | 6B | podman in Linux [tiny tweaks needed] | @mormegil-cz |
 | NVIDIA RTX 3080Ti| 12GB | 1 | Yes | 350M, 2B | | @??? |
+| NVIDIA RTX 3070Ti | 8GB | 1| Yes | 350M, 2B | Tested in Docker-in-WSL2 | @m5kro |
 | NVIDIA RTX 3060Ti | 8GB | 1| Yes | 350M, 2B | Tested in Docker-in-WSL | @dewacandra4 |
 | NVIDIA RTX 2080Ti| 12GB | 1 | Yes | 350M, 2B, 6B | | @leemgs |
 | NVIDIA RTX 2080| 8GB | 1 | Yes | 350M | Docker-in-WSL, Windows 10, 16GB, slow | @enoris75 |
