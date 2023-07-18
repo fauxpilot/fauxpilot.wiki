@@ -25,3 +25,4 @@ This page documents the GPU configurations that are known to work (or not work) 
 | NVIDIA GTX 1060 | 6GB | 1 | Yes | 350M | Linux as is | @billyblackburn |
 | NVIDIA Titan Xp | 12GB | 1 | Yes | 350M, 2B, 6B | | @leemgs |
 | AMD RX6800XT | 16GB | 1 | Yes | 2B | Python Backend Only. Used hack as https://github.com/fauxpilot/fauxpilot/discussions/81#discussioncomment-5785300. triton transformer backend will crash.  | @Ghost-Assassin | 
+| NVIDIA Quadro T2000 | 36GB (4GB dedicated, 32GB shared) | 1 | Yes | 350M, 2B, 6B| ~8s for 10 solution on smallest model. All others using shared memory are extremely slow, 16B loads but doesn't work | @MikeS159 |
